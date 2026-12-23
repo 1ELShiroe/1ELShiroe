@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-label="lap timing board">
+<defs>
+ <linearGradient id="deck" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0f141b"/><stop offset="100%" stop-color="#05070a"/></linearGradient>
+ <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#131a23"/><stop offset="100%" stop-color="#0a0e14"/></linearGradient>
+ <linearGradient id="rl" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#FF2800" stop-opacity=".05"/><stop offset="50%" stop-color="#FF2800"/><stop offset="100%" stop-color="#FF2800" stop-opacity=".05"/></linearGradient>
+ <linearGradient id="flagfade" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fff" stop-opacity=".95"/><stop offset="100%" stop-color="#fff" stop-opacity=".30"/></linearGradient>
+ <pattern id="chk" width="36" height="36" patternUnits="userSpaceOnUse">
+  <rect width="36" height="36" fill="#e9eff6"/><rect width="18" height="18" fill="#0d1117"/><rect x="18" y="18" width="18" height="18" fill="#0d1117"/>
+ </pattern>
+ <mask id="flagmask"><rect width="1200" height="52" fill="url(#flagfade)"/></mask>
+</defs>
+<rect width="1200" height="200" fill="url(#deck)"/>
+<g mask="url(#flagmask)"><rect x="-72" y="0" width="1320" height="52" fill="url(#chk)" opacity=".92"><animateTransform attributeName="transform" type="translate" values="0 0;-36 0" dur="0.95s" repeatCount="indefinite"/></rect></g>
+<rect y="52" width="1200" height="3" fill="url(#rl)"/>
+<text x="62" y="84" font-family="Consolas, Menlo, monospace" font-size="11" fill="#7d8da1" letter-spacing="3.5">LAP TIME</text>
+<rect x="58" y="92" width="300" height="60" rx="6" fill="url(#scr)" stroke="#2b3542" stroke-width="1.5"/>
+<text x="86" y="135" font-family="Consolas, Menlo, monospace" font-size="34" font-weight="700" fill="#eaf2fb">1:2</text>
+<clipPath id="c2036"><rect x="-9.5" y="-31.200000000000003" width="19" height="40"/></clipPath>
+<g transform="translate(152.5,135)" clip-path="url(#c2036)">
+ <g font-family="Consolas, Menlo, monospace" font-size="34" font-weight="700" fill="#eaf2fb" text-anchor="middle">
+  <animateTransform attributeName="transform" type="translate" values="0 0;0 -40;0 -80;0 -120;0 -160;0 -200;0 -240;0 -280;0 -320;0 -360;0 -400" dur="1.9s" begin="0s" calcMode="discrete" repeatCount="indefinite"/>
+  <text y="0">0</text>
+  <text y="40">1</text>
+  <text y="80">2</text>
+  <text y="120">3</text>
+  <text y="160">4</text>
+  <text y="200">5</text>
+  <text y="240">6</text>
+  <text y="280">7</text>
+  <text y="320">8</text>
+  <text y="360">9</text>
+  <text y="0">0</text>
+ </g></g>
+<text x="162" y="135" font-family="Consolas, Menlo, monospace" font-size="34" font-weight="700" fill="#FF2800">.</text>
+<clipPath id="c2174"><rect x="-9.5" y="-31.200000000000003" width="19" height="40"/></clipPath>
+<g transform="translate(190.5,135)" clip-path="url(#c2174)">
+ <g font-family="Consolas, Menlo, monospace" font-size="34" font-weight="700" fill="#eaf2fb" text-anchor="middle">
+  <animateTransform attributeName="transform" type="translate" values="0 0;0 -40;0 -80;0 -120;0 -160;0 -200;0 -240;0 -280;0 -320;0 -360;0 -400" dur="0.62s" begin="0s" calcMode="discrete" repeatCount="indefinite"/>
+  <text y="0">0</text>
+  <text y="40">1</text>
+  <text y="80">2</text>
+  <text y="120">3</text>
+  <text y="160">4</text>
+  <text y="200">5</text>
+  <text y="240">6</text>
+  <text y="280">7</text>
+  <text y="320">8</text>
+  <text y="360">9</text>
+  <text y="0">0</text>
+ </g></g>
+<clipPath id="c2262"><rect x="-9.5" y="-31.200000000000003" width="19" height="40"/></clipPath>
+<g transform="translate(209.5,135)" clip-path="url(#c2262)">
+ <g font-family="Consolas, Menlo, monospace" font-size="34" font-weight="700" fill="#eaf2fb" text-anchor="middle">
+  <animateTransform attributeName="transform" type="translate" values="0 0;0 -40;0 -80;0 -120;0 -160;0 -200;0 -240;0 -280;0 -320;0 -360;0 -400" dur="0.17s" begin="0s" calcMode="discrete" repeatCount="indefinite"/>
+  <text y="0">0</text>
+  <text y="40">1</text>
+  <text y="80">2</text>
+  <text y="120">3</text>
+  <text y="160">4</text>
+  <text y="200">5</text>
+  <text y="240">6</text>
+  <text y="280">7</text>
+  <text y="320">8</text>
+  <text y="360">9</text>
+  <text y="0">0</text>
+ </g></g>
+<clipPath id="c2384"><rect x="-9.5" y="-31.200000000000003" width="19" height="40"/></clipPath>
+<g transform="translate(228.5,135)" clip-path="url(#c2384)">
+ <g font-family="Consolas, Menlo, monospace" font-size="34" font-weight="700" fill="#eaf2fb" text-anchor="middle">
+  <animateTransform attributeName="transform" type="translate" values="0 0;0 -40;0 -80;0 -120;0 -160;0 -200;0 -240;0 -280;0 -320;0 -360;0 -400" dur="0.055s" begin="0s" calcMode="discrete" repeatCount="indefinite"/>
+  <text y="0">0</text>
+  <text y="40">1</text>
+  <text y="80">2</text>
+  <text y="120">3</text>
+  <text y="160">4</text>
+  <text y="200">5</text>
+  <text y="240">6</text>
+  <text y="280">7</text>
+  <text y="320">8</text>
+  <text y="360">9</text>
+  <text y="0">0</text>
+ </g></g>
+<text x="256" y="135" font-family="Consolas, Menlo, monospace" font-size="13" fill="#7d8da1">LAP 12</text>
+<circle cx="330" cy="107" r="5" fill="#FF2800"><animate attributeName="opacity" values="1;.15;1" dur="1s" repeatCount="indefinite"/></circle>
+<text x="406" y="84" font-family="Consolas, Menlo, monospace" font-size="11" fill="#7d8da1" letter-spacing="3.5">SECTORS</text>
+<rect x="402" y="92" width="114" height="60" rx="6" fill="url(#scr)" stroke="#2b3542" stroke-width="1.5"/>
+<text x="416" y="114" font-family="Consolas, Menlo, monospace" font-size="12" fill="#7d8da1" letter-spacing="2">S1</text>
+<text x="416" y="140" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#2ecc71">28.114</text>
+<rect x="402" y="146" width="114" height="4" rx="2" fill="#2ecc71" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0;0.001;0.3323;0.3333;1" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<rect x="528" y="92" width="114" height="60" rx="6" fill="url(#scr)" stroke="#2b3542" stroke-width="1.5"/>
+<text x="542" y="114" font-family="Consolas, Menlo, monospace" font-size="12" fill="#7d8da1" letter-spacing="2">S2</text>
+<text x="542" y="140" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#B14CFF">31.902</text>
+<rect x="528" y="146" width="114" height="4" rx="2" fill="#B14CFF" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3333;0.3343;0.6657;0.6667;1" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<rect x="654" y="92" width="114" height="60" rx="6" fill="url(#scr)" stroke="#2b3542" stroke-width="1.5"/>
+<text x="668" y="114" font-family="Consolas, Menlo, monospace" font-size="12" fill="#7d8da1" letter-spacing="2">S3</text>
+<text x="668" y="140" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#2ecc71">23.440</text>
+<rect x="654" y="146" width="114" height="4" rx="2" fill="#2ecc71" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.6667;0.6677;0.999;1.0;1" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<text x="800" y="84" font-family="Consolas, Menlo, monospace" font-size="11" fill="#7d8da1" letter-spacing="3.5">BEST LAP</text>
+<rect x="796" y="92" width="196" height="60" rx="6" fill="url(#scr)" stroke="#B14CFF" stroke-width="1.5"/>
+<text x="812" y="135" font-family="Consolas, Menlo, monospace" font-size="30" font-weight="700" fill="#B14CFF">1:22.918</text>
+<text x="1026" y="84" font-family="Consolas, Menlo, monospace" font-size="11" fill="#7d8da1" letter-spacing="3.5">DELTA</text>
+<rect x="1022" y="92" width="120" height="60" rx="6" fill="url(#scr)" stroke="#2b3542" stroke-width="1.5"/>
+<text x="1082" y="131" font-family="Consolas, Menlo, monospace" font-size="22" font-weight="700" fill="#2ecc71" text-anchor="middle" opacity="0">-0.538<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0;0.001;0.3323;0.3333;1" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/></text>
+<text x="1082" y="131" font-family="Consolas, Menlo, monospace" font-size="22" font-weight="700" fill="#FF2800" text-anchor="middle" opacity="0">+0.214<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3333;0.3343;0.6657;0.6667;1" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/></text>
+<text x="1082" y="131" font-family="Consolas, Menlo, monospace" font-size="22" font-weight="700" fill="#2ecc71" text-anchor="middle" opacity="0">-0.091<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.6667;0.6677;0.999;1.0;1" dur="3.6s" calcMode="discrete" repeatCount="indefinite"/></text>
+<rect y="170" width="1200" height="2" fill="url(#rl)"/>
+<text x="600" y="190" font-family="Consolas, Menlo, monospace" font-size="12" fill="#7d8da1" text-anchor="middle" letter-spacing="3.5">FINISH LINE &#183; THANKS FOR THE RIDE &#183; LET&#39;S TALK</text>
+</svg>

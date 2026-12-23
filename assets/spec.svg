@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1561" width="1200" height="1561" role="img" aria-label="technical specification">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#151a21"/><stop offset="60%" stop-color="#0d1117"/><stop offset="100%" stop-color="#05070a"/></linearGradient>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#212c3c" stroke-width="1" stroke-opacity=".5"/></pattern>
+</defs>
+<rect width="1200" height="1561" fill="url(#bg)"/>
+<rect width="1200" height="1561" fill="url(#grid)"/>
+<text x="56" y="78" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="48" font-weight="900" fill="#e8eef6" letter-spacing="1">TECHNICAL SPECIFICATION</text>
+<rect x="56" y="96" width="89" height="4" fill="#FF2800"/>
+<text x="56" y="133" font-family="Consolas, Menlo, monospace" font-size="19" fill="#8a9bb0" letter-spacing="2.5">MODEL JS&#8211;2020 &#183; CHASSIS ELSHIROE &#183; CLASS SOFTWARE ENGINEER</text>
+<text x="1144" y="78" font-family="Consolas, Menlo, monospace" font-size="19" fill="#8a9bb0" text-anchor="end" letter-spacing="2">SHEET 01 / 01</text>
+<rect x="41" y="159" width="1118" height="50" fill="#ffffff" fill-opacity=".022"/>
+<rect x="56" y="168" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="181" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">LANGUAGES</text>
+<text x="233" y="181" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">C# &#183; TypeScript &#183; JavaScript &#183; Python &#183; Java &#183; Dart</text>
+<rect x="56" y="218" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="231" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">BACKEND</text>
+<text x="233" y="231" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">.NET Core &#183; ASP.NET Core &#183; Node.js &#183; NestJS &#183; Express &#183; FastAPI &#183; Bun</text>
+<rect x="41" y="259" width="1118" height="50" fill="#ffffff" fill-opacity=".022"/>
+<rect x="56" y="268" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="281" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">FRONTEND</text>
+<text x="233" y="281" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">React &#183; Next.js &#183; Blazor &#183; .NET MAUI &#183; Flutter &#183; HTML &#183; CSS</text>
+<rect x="56" y="318" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="331" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">UI / STATE</text>
+<text x="233" y="331" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">Tailwind CSS &#183; Radix UI &#183; TanStack Query &#183; TanStack Table</text>
+<text x="233" y="364" font-family="Consolas, Menlo, monospace" font-size="23" fill="#8a9bb0">React Hook Form &#183; Zod &#183; Recharts</text>
+<rect x="41" y="392" width="1118" height="50" fill="#ffffff" fill-opacity=".022"/>
+<rect x="56" y="401" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="414" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">API</text>
+<text x="233" y="414" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">REST &#183; GraphQL &#183; tRPC &#183; OpenAPI / NSwag &#183; Swagger &#183; SignalR</text>
+<rect x="56" y="451" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="464" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">DATABASES</text>
+<text x="233" y="464" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">PostgreSQL &#183; SQL Server &#183; MySQL &#183; MariaDB &#183; MongoDB &#183; Redis &#183; InfluxDB</text>
+<rect x="41" y="492" width="1118" height="50" fill="#ffffff" fill-opacity=".022"/>
+<rect x="56" y="501" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="514" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">DATA ACCESS</text>
+<text x="233" y="514" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">Entity Framework Core &#183; Dapper &#183; Prisma &#183; Drizzle &#183; Npgsql &#183; PgBouncer</text>
+<rect x="56" y="551" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="564" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">MESSAGING</text>
+<text x="233" y="564" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">RabbitMQ &#183; MassTransit &#183; Kafka &#183; Redpanda &#183; event-driven &#183; Node-RED</text>
+<rect x="41" y="592" width="1118" height="83" fill="#ffffff" fill-opacity=".022"/>
+<rect x="56" y="601" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="614" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">ARCHITECTURE</text>
+<text x="233" y="614" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">DDD &#183; Clean Architecture &#183; SOLID &#183; CQRS &#183; Microservices &#183; Saga</text>
+<text x="233" y="647" font-family="Consolas, Menlo, monospace" font-size="23" fill="#8a9bb0">Idempotency</text>
+<rect x="56" y="684" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="697" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">RESILIENCE</text>
+<text x="233" y="697" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">Polly &#183; Circuit Breaker &#183; Retry policy &#183; Health Checks &#183; dead-letter</text>
+<rect x="41" y="725" width="1118" height="83" fill="#ffffff" fill-opacity=".022"/>
+<rect x="56" y="734" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="747" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">CONTAINERS</text>
+<text x="233" y="747" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">Docker &#183; Docker Compose &#183; Docker Swarm &#183; Kubernetes &#183; K9s</text>
+<text x="233" y="780" font-family="Consolas, Menlo, monospace" font-size="23" fill="#8a9bb0">Testcontainers</text>
+<rect x="56" y="817" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="830" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">CLOUD</text>
+<text x="233" y="830" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">AWS &#183; Oracle Cloud &#183; Azure &#183; Linux VPS</text>
+<rect x="41" y="858" width="1118" height="50" fill="#ffffff" fill-opacity=".022"/>
+<rect x="56" y="867" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="880" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">STORAGE</text>
+<text x="233" y="880" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">Amazon S3 &#183; Cloudflare R2 &#183; MinIO &#183; SFTP</text>
+<rect x="56" y="917" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="930" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">CI / CD</text>
+<text x="233" y="930" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">Azure DevOps &#183; Jenkins &#183; GitHub Actions &#183; Dokploy &#183; Turborepo</text>
+<rect x="41" y="958" width="1118" height="50" fill="#ffffff" fill-opacity=".022"/>
+<rect x="56" y="967" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="980" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">EDGE</text>
+<text x="233" y="980" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">APISIX &#183; Traefik &#183; Nginx &#183; Cloudflare</text>
+<rect x="56" y="1017" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="1030" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">IDENTITY</text>
+<text x="233" y="1030" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">Keycloak &#183; IdentityServer4 &#183; OAuth 2.0 &#183; JWT &#183; IdP pr&#243;prio</text>
+<rect x="41" y="1058" width="1118" height="50" fill="#ffffff" fill-opacity=".022"/>
+<rect x="56" y="1067" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="1080" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">COMPLIANCE</text>
+<text x="233" y="1080" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">KYC &#183; KYB &#183; antifraude &#183; concilia&#231;&#227;o</text>
+<rect x="56" y="1117" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="1130" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">PAYMENTS</text>
+<text x="233" y="1130" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">Stripe &#183; Mercado Pago &#183; Pagar.me &#183; Celcoin &#183; PayPal &#183; AppDirect</text>
+<rect x="41" y="1158" width="1118" height="50" fill="#ffffff" fill-opacity=".022"/>
+<rect x="56" y="1167" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="1180" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">OBSERVABILITY</text>
+<text x="233" y="1180" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">Grafana &#183; Prometheus &#183; Loki &#183; Promtail &#183; Telegraf &#183; Serilog &#183; cAdvisor</text>
+<rect x="56" y="1217" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="1230" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">TESTING</text>
+<text x="233" y="1230" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">xUnit &#183; Jest &#183; Moq &#183; FluentAssertions &#183; Playwright &#183; Selenium</text>
+<text x="233" y="1263" font-family="Consolas, Menlo, monospace" font-size="23" fill="#8a9bb0">Puppeteer &#183; k6 &#183; Bogus</text>
+<rect x="41" y="1291" width="1118" height="50" fill="#ffffff" fill-opacity=".022"/>
+<rect x="56" y="1300" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="1313" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">AUTOMATION</text>
+<text x="233" y="1313" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">Quartz &#183; FluentScheduler &#183; web scraping &#183; crawlers &#183; bots &#183; OCR</text>
+<rect x="56" y="1350" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="1363" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">LIBRARIES</text>
+<text x="233" y="1363" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">Autofac &#183; AutoMapper &#183; FluentValidation &#183; Newtonsoft.Json &#183; RestSharp</text>
+<text x="233" y="1396" font-family="Consolas, Menlo, monospace" font-size="23" fill="#8a9bb0">Flurl &#183; SSH.NET</text>
+<rect x="41" y="1424" width="1118" height="50" fill="#ffffff" fill-opacity=".022"/>
+<rect x="56" y="1433" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="1446" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">AI / DATA</text>
+<text x="233" y="1446" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">MCP servers &#183; Apache Superset</text>
+<rect x="56" y="1483" width="9" height="9" fill="#FF2800"/>
+<text x="74" y="1496" font-family="Consolas, Menlo, monospace" font-size="20" font-weight="700" fill="#FF2800" letter-spacing="1.5">WAYS OF WORK</text>
+<text x="233" y="1496" font-family="Consolas, Menlo, monospace" font-size="23" fill="#e8eef6">Git &#183; Scrum &#183; code review &#183; mentoring &#183; tech leadership</text>
+</svg>

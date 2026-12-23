@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 978" width="1200" height="978" role="img" aria-label="race strategy: parallel stints">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#151a21"/><stop offset="60%" stop-color="#0d1117"/><stop offset="100%" stop-color="#05070a"/></linearGradient>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#212c3c" stroke-width="1" stroke-opacity=".5"/></pattern>
+</defs>
+<rect width="1200" height="978" fill="url(#bg)"/>
+<rect width="1200" height="978" fill="url(#grid)"/>
+<text x="56" y="78" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="48" font-weight="900" fill="#e8eef6" letter-spacing="1">RACE STRATEGY</text>
+<rect x="56" y="96" width="89" height="4" fill="#FF2800"/>
+<text x="56" y="133" font-family="Consolas, Menlo, monospace" font-size="19" fill="#8a9bb0" letter-spacing="2.5">HIST&#211;RICO DE ATUA&#199;&#195;O &#183; 2022 &#8594; HOJE</text>
+<line x1="285.0" y1="177" x2="285.0" y2="532" stroke="#2b3542" stroke-width="1" stroke-opacity=".5"/>
+<text x="285.0" y="569" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0" text-anchor="middle">2022</text>
+<line x1="456.8" y1="177" x2="456.8" y2="532" stroke="#2b3542" stroke-width="1" stroke-opacity=".5"/>
+<text x="456.8" y="569" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0" text-anchor="middle">2023</text>
+<line x1="628.6" y1="177" x2="628.6" y2="532" stroke="#2b3542" stroke-width="1" stroke-opacity=".5"/>
+<text x="628.6" y="569" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0" text-anchor="middle">2024</text>
+<line x1="800.4" y1="177" x2="800.4" y2="532" stroke="#2b3542" stroke-width="1" stroke-opacity=".5"/>
+<text x="800.4" y="569" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0" text-anchor="middle">2025</text>
+<line x1="972.2" y1="177" x2="972.2" y2="532" stroke="#2b3542" stroke-width="1" stroke-opacity=".5"/>
+<text x="972.2" y="569" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0" text-anchor="middle">2026</text>
+<line x1="1144.0" y1="177" x2="1144.0" y2="532" stroke="#2b3542" stroke-width="1" stroke-opacity=".5"/>
+<text x="1144.0" y="569" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0" text-anchor="middle">2027</text>
+<rect x="56" y="192" width="1088" height="85" fill="#ffffff" fill-opacity=".018"/>
+<text x="56" y="220" font-family="Consolas, Menlo, monospace" font-size="21" font-weight="700" fill="#e8eef6">FREELANCE</text>
+<text x="56" y="244" font-family="Consolas, Menlo, monospace" font-size="18" fill="#4cc9f0">Freelancer</text>
+<text x="56" y="266" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">2022 &#8211; hoje</text>
+<rect x="285.0" y="222.0" width="859.0" height="28" rx="14" fill="#4cc9f0" fill-opacity=".20"/>
+<rect x="285.0" y="222.0" width="0" height="28" rx="14" fill="#4cc9f0" fill-opacity=".95"><animate attributeName="width" values="0;859.0;859.0" keyTimes="0;0.6;1" dur="2.4s" begin="0.0s" fill="freeze" repeatCount="1"/></rect>
+<text x="56" y="305" font-family="Consolas, Menlo, monospace" font-size="21" font-weight="700" fill="#e8eef6">GWCLOUD</text>
+<text x="56" y="329" font-family="Consolas, Menlo, monospace" font-size="18" fill="#FF2800">Software Developer</text>
+<text x="56" y="351" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">abr/23 &#8211; dez/26</text>
+<rect x="499.8" y="307.0" width="635.7" height="28" rx="14" fill="#FF2800" fill-opacity=".20"/>
+<rect x="499.8" y="307.0" width="0" height="28" rx="14" fill="#FF2800" fill-opacity=".95"><animate attributeName="width" values="0;635.7;635.7" keyTimes="0;0.6;1" dur="2.4s" begin="0.18s" fill="freeze" repeatCount="1"/></rect>
+<rect x="56" y="362" width="1088" height="85" fill="#ffffff" fill-opacity=".018"/>
+<text x="56" y="390" font-family="Consolas, Menlo, monospace" font-size="21" font-weight="700" fill="#e8eef6">MUTUAL CAPITAL</text>
+<text x="56" y="414" font-family="Consolas, Menlo, monospace" font-size="18" fill="#f1c40f">Tech Leader</text>
+<text x="56" y="436" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">dez/25 &#8211; dez/26</text>
+<rect x="965.3" y="392.0" width="171.8" height="28" rx="14" fill="#f1c40f" fill-opacity=".20"/>
+<rect x="965.3" y="392.0" width="0" height="28" rx="14" fill="#f1c40f" fill-opacity=".95"><animate attributeName="width" values="0;171.8;171.8" keyTimes="0;0.6;1" dur="2.4s" begin="0.36s" fill="freeze" repeatCount="1"/></rect>
+<text x="56" y="475" font-family="Consolas, Menlo, monospace" font-size="21" font-weight="700" fill="#e8eef6">SYNKESTRA</text>
+<text x="56" y="499" font-family="Consolas, Menlo, monospace" font-size="18" fill="#f1c40f">Tech Leader</text>
+<text x="56" y="521" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">ago/26 &#8211; hoje</text>
+<rect x="1073.6" y="477.0" width="70.4" height="28" rx="14" fill="#f1c40f" fill-opacity=".20"/>
+<rect x="1073.6" y="477.0" width="0" height="28" rx="14" fill="#f1c40f" fill-opacity=".95"><animate attributeName="width" values="0;70.4;70.4" keyTimes="0;0.6;1" dur="2.4s" begin="0.54s" fill="freeze" repeatCount="1"/></rect>
+<line x1="56" y1="595" x2="1144" y2="595" stroke="#2b3542" stroke-width="1"/>
+<rect x="56" y="625" width="30" height="17" rx="7" fill="#4cc9f0"/>
+<text x="97" y="639" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0" letter-spacing="1.5">FREELANCE</text>
+<rect x="249" y="625" width="30" height="17" rx="7" fill="#FF2800"/>
+<text x="290" y="639" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0" letter-spacing="1.5">TEMPO INTEGRAL</text>
+<rect x="491" y="625" width="30" height="17" rx="7" fill="#f1c40f"/>
+<text x="532" y="639" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0" letter-spacing="1.5">TECH LEAD</text>
+<line x1="56" y1="687" x2="1144" y2="687" stroke="#2b3542" stroke-width="1"/>
+<rect x="56" y="717" width="13" height="13" fill="#FF2800"/>
+<text x="82" y="729" font-family="Consolas, Menlo, monospace" font-size="18" font-weight="700" fill="#FF2800" letter-spacing="3">STINT REPORT</text>
+<text x="56" y="772" font-family="Consolas, Menlo, monospace" font-size="18" font-weight="700" fill="#4cc9f0" letter-spacing="1.5">FREELANCE</text>
+<circle cx="62" cy="795" r="2.5" fill="#2b3542"/>
+<text x="76" y="801" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">automa&#231;&#245;es sob demanda</text>
+<circle cx="62" cy="823" r="2.5" fill="#2b3542"/>
+<text x="76" y="829" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">software sob medida</text>
+<circle cx="62" cy="851" r="2.5" fill="#2b3542"/>
+<text x="76" y="857" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">crawlers e integra&#231;&#245;es</text>
+<circle cx="62" cy="879" r="2.5" fill="#2b3542"/>
+<text x="76" y="885" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">web apps React / Next</text>
+<circle cx="62" cy="907" r="2.5" fill="#2b3542"/>
+<text x="76" y="913" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">entrega ponta a ponta</text>
+<text x="328" y="772" font-family="Consolas, Menlo, monospace" font-size="18" font-weight="700" fill="#FF2800" letter-spacing="1.5">GWCLOUD</text>
+<circle cx="334" cy="795" r="2.5" fill="#2b3542"/>
+<text x="348" y="801" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">microsservi&#231;os .NET/Node</text>
+<circle cx="334" cy="823" r="2.5" fill="#2b3542"/>
+<text x="348" y="829" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">APIs tamb&#233;m em Java</text>
+<circle cx="334" cy="851" r="2.5" fill="#2b3542"/>
+<text x="348" y="857" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">conectores SAP e CRM</text>
+<circle cx="334" cy="879" r="2.5" fill="#2b3542"/>
+<text x="348" y="885" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">pagamentos e cobran&#231;a</text>
+<circle cx="334" cy="907" r="2.5" fill="#2b3542"/>
+<text x="348" y="913" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">Kubernetes e Azure DevOps</text>
+<text x="600" y="772" font-family="Consolas, Menlo, monospace" font-size="18" font-weight="700" fill="#f1c40f" letter-spacing="1.5">MUTUAL CAPITAL</text>
+<circle cx="606" cy="795" r="2.5" fill="#2b3542"/>
+<text x="620" y="801" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">core do financeiro</text>
+<circle cx="606" cy="823" r="2.5" fill="#2b3542"/>
+<text x="620" y="829" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">motor de pagamento</text>
+<circle cx="606" cy="851" r="2.5" fill="#2b3542"/>
+<text x="620" y="857" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">onboarding KYC e KYB</text>
+<circle cx="606" cy="879" r="2.5" fill="#2b3542"/>
+<text x="620" y="885" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">adquir&#234;ncia e split</text>
+<circle cx="606" cy="907" r="2.5" fill="#2b3542"/>
+<text x="620" y="913" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">infra AWS e lideran&#231;a</text>
+<text x="872" y="772" font-family="Consolas, Menlo, monospace" font-size="18" font-weight="700" fill="#f1c40f" letter-spacing="1.5">SYNKESTRA</text>
+<circle cx="878" cy="795" r="2.5" fill="#2b3542"/>
+<text x="892" y="801" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">motor de pagamento</text>
+<circle cx="878" cy="823" r="2.5" fill="#2b3542"/>
+<text x="892" y="829" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">IdP pr&#243;prio (OAuth)</text>
+<circle cx="878" cy="851" r="2.5" fill="#2b3542"/>
+<text x="892" y="857" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">onboarding KYC e KYB</text>
+<circle cx="878" cy="879" r="2.5" fill="#2b3542"/>
+<text x="892" y="885" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">servidores MCP</text>
+<circle cx="878" cy="907" r="2.5" fill="#2b3542"/>
+<text x="892" y="913" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8a9bb0">Oracle Cloud e Swarm</text>
+</svg>
